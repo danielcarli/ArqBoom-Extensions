@@ -56,7 +56,7 @@ You need Blender 5.1 or later, with Bonsai installed.
 
 3. Search for **ArqBoom** and click **Install** on the add-ons you want.
 
-From then on, Blender tells you when there is a new version, and you update it right there.
+From then on, Blender tells you when there is a new version, and you update it right there. To look for one right away, open the **v** menu at the top right of **Get Extensions** and choose **Refresh Remote**. The refresh button inside **Repositories** only checks the repository selected in the list.
 
 Did you install one of them from a zip before? Uninstall that copy first, because two copies of an add-on clash.
 

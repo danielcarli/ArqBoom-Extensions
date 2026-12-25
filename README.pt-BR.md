@@ -56,7 +56,7 @@ Você precisa do Blender 5.1 ou mais novo, com o Bonsai instalado.
 
 3. Procure **ArqBoom** e clique em **Install** nos complementos que quiser.
 
-Daí em diante, o Blender avisa quando há versão nova, e você atualiza ali mesmo.
+Daí em diante, o Blender avisa quando há versão nova, e você atualiza ali mesmo. Para procurar na hora, abra o menu **v**, no alto à direita de **Get Extensions**, e escolha **Refresh Remote**. O botão de atualizar dentro de **Repositories** só consulta o repositório selecionado na lista.
 
 Já instalou algum deles por um zip? Desinstale essa cópia antes, porque duas cópias entram em conflito.
 
