@@ -1,6 +1,6 @@
 # ArqBoom Extensions
 
-*[Português](README.pt-BR.md)*
+*[Português](README.pt-BR.md) · [Español](README.es.md)*
 
 Update address of the ArqBoom add-ons for [Blender](https://www.blender.org/) with [Bonsai](https://bonsaibim.org/).
 

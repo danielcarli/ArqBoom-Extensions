@@ -1,6 +1,6 @@
 # ArqBoom Extensions
 
-*[English](README.md)*
+*[English](README.md) · [Español](README.es.md)*
 
 Endereço de atualização dos complementos ArqBoom para o [Blender](https://www.blender.org/) com o [Bonsai](https://bonsaibim.org/).
 
