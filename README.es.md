@@ -20,6 +20,7 @@ No más ocultar cielos rasos y losas a mano. **3D Floor Viewer** crea una pesta�
 
 - **Un clic por piso**, más una pestaña con el proyecto entero.
 - **Aísle cualquier ambiente** desde un menú y vuelva al piso con un botón.
+- **Vea todo lo que atraviesa el piso**, como chimeneas y bajantes, y oculte cualquier pieza o categoría solo en esa vista.
 - **Vista isométrica del ambiente** con un clic, con los cortes en gris oscuro, como en una lámina.
 - **Un solo modelo:** lo que cambia en una pestaña cambia en todas.
 - **Su IFC queda intacto:** el complemento no escribe nada en el archivo.

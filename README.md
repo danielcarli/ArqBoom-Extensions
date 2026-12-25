@@ -20,6 +20,7 @@ Stop hiding ceilings and slabs by hand. **3D Floor Viewer** creates one 3D tab p
 
 - **One click per storey**, plus a tab with the whole project.
 - **Isolate any room** from a menu, and go back to the floor with one button.
+- **See everything that passes through a floor**, such as chimneys and risers, and hide any piece or category in one view only.
 - **Isometric view of a room** in one click, with the cuts filled in dark grey, as on a drawing sheet.
 - **A single model:** what you change in one tab changes in all of them.
 - **Your IFC stays untouched:** the add-on writes nothing to the file.
