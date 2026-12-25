@@ -3,7 +3,7 @@
 Endereço de atualização dos complementos ArqBoom para o Blender com o Bonsai. *Update address of the ArqBoom add-ons for Blender with Bonsai.*
 
 ```
-https://danielcarli.github.io/ArqBoom-Extensions/index.json
+https://raw.githubusercontent.com/danielcarli/ArqBoom-Extensions/main/index.json
 ```
 
 1. No Blender, abra **Edit > Preferences > Get Extensions**. / *In Blender, open Edit > Preferences > Get Extensions.*
