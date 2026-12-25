@@ -1,0 +1,56 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "assetlib_auth_method": "PER_LIBRARY",
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "arqboom_rev_mode",
+      "name": "ArqBoom Bonsai Rev Mode",
+      "tagline": "Ribbon, properties palette and project browser for Bonsai",
+      "version": "1.0.0",
+      "type": "add-on",
+      "maintainer": "ArqBoom",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.1.0",
+      "copyright": [
+        "2026 ArqBoom"
+      ],
+      "permissions": {
+        "files": "Save the quantities as a spreadsheet, where you choose"
+      },
+      "tags": [
+        "3D View",
+        "User Interface"
+      ],
+      "archive_url": "./arqboom_rev_mode-1.0.0.zip",
+      "archive_size": 51281,
+      "archive_hash": "sha256:cf7b391c4861cb702229c271764d04897c53246a2ecc73260343340cca3dede0"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "arqboom_floor_viewer",
+      "name": "ArqBoom Bonsai 3D Floor Viewer",
+      "tagline": "A 3D tab per storey and a view of each room of the IFC project",
+      "version": "1.1.1",
+      "type": "add-on",
+      "maintainer": "ArqBoom",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.1.0",
+      "copyright": [
+        "2026 ArqBoom"
+      ],
+      "tags": [
+        "3D View",
+        "User Interface"
+      ],
+      "archive_url": "./arqboom_floor_viewer-1.1.1.zip",
+      "archive_size": 10144,
+      "archive_hash": "sha256:71c846682c76385498998fbbdc9a2f087451e7dc2bac4e39e21dfcaed07efbe1"
+    }
+  ]
+}
