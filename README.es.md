@@ -20,8 +20,11 @@ No más ocultar cielos rasos y losas a mano. **3D Floor Viewer** crea una pesta�
 
 - **Un clic por piso**, más una pestaña con el proyecto entero.
 - **Aísle cualquier ambiente** desde un menú y vuelva al piso con un botón.
+- **Vista isométrica del ambiente** con un clic, con los cortes en gris oscuro, como en una lámina.
 - **Un solo modelo:** lo que cambia en una pestaña cambia en todas.
 - **Su IFC queda intacto:** el complemento no escribe nada en el archivo.
+
+![La sala en vista isométrica, con los cortes en gris oscuro](images/isometric-view.png)
 
 [Más sobre 3D Floor Viewer (en inglés)](https://github.com/danielcarli/ArqBoom-Bonsai-3D-Floor-Viewer)
 

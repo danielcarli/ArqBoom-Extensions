@@ -20,8 +20,11 @@ Chega de esconder forro e laje na mão. O **3D Floor Viewer** cria uma aba 3D pa
 
 - **Um clique por andar**, e mais uma aba com o projeto inteiro.
 - **Isole qualquer ambiente** por um menu e volte ao andar com um botão.
+- **Vista isométrica do ambiente** com um clique, com os cortes em cinza escuro, como em uma prancha.
 - **Um modelo só:** o que você muda em uma aba muda em todas.
 - **O seu IFC fica intacto:** o complemento não grava nada no arquivo.
+
+![A sala em vista isométrica, com os cortes em cinza escuro](images/isometric-view.png)
 
 [Mais sobre o 3D Floor Viewer](https://github.com/danielcarli/ArqBoom-Bonsai-3D-Floor-Viewer/blob/main/README.pt-BR.md)
 
